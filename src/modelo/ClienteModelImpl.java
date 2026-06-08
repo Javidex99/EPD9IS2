@@ -8,7 +8,7 @@ import modelo.persistencia.ClienteDAO;
 import modelo.persistencia.FacturaDAO;
 import modelo.persistencia.JDBC.ClienteDAOJDBC;
 import modelo.persistencia.JDBC.FacturaDAOJDBC;
-
+//koijfnev
 /**
  *
  * @author IS2: Norberto Díaz-Díaz, Roberto Ruiz

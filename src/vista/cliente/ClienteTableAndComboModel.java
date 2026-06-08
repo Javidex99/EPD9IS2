@@ -9,7 +9,7 @@ import javax.swing.event.TableModelEvent;
 import javax.swing.event.TableModelListener;
 import javax.swing.table.TableModel;
 import modelo.entidades.Cliente;
-
+//poiwjrfijqfq
 /**
  *
  * @author Norberto Díaz-Díaz

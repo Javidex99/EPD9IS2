@@ -5,7 +5,7 @@ import java.util.List;
 import modelo.entidades.Factura;
 import modelo.persistencia.FacturaDAO;
 import modelo.persistencia.JDBC.FacturaDAOJDBC;
-
+//poiuhfverf
 /**
  *
  * @author IS2: Norberto Díaz-Díaz, Roberto Ruiz

@@ -3,7 +3,7 @@ package modelo;
 import modelo.entidades.Cliente;
 import controlador.ClienteController;
 import java.util.List;
-
+//poiufdej
 /**
  *
  * @author IS2: Norberto Díaz-Díaz

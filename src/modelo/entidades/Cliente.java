@@ -1,7 +1,7 @@
 package modelo.entidades;
 
 import java.io.Serializable;
-
+//gbv
 /**
  *
  * @author IS2: Norberto Díaz-Díaz
